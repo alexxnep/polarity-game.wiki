@@ -1,0 +1,1 @@
+Polarity · Полярность — build 1.2 · [Changelog](https://github.com/alexxnep/polarity-game/releases/tag/v1.2) · [Rights](https://github.com/alexxnep/polarity-game/blob/main/RIGHTS.md) · Found a mistake on this page? Ошибка на странице? → [Issues](https://github.com/alexxnep/polarity-game/issues/new/choose)

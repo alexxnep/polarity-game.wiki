@@ -2,6 +2,8 @@
 
 **[▶ Play in the browser](https://alexxnep.github.io/polarity-game/)** · [Download the latest build](https://github.com/alexxnep/polarity-game/releases/latest) · [Русская версия вики](Главная)
 
+**Offline.** Download the actual version 1.2 [`index.html` file](https://github.com/alexxnep/polarity-game/releases/latest/download/index.html) and open it locally. The standalone file contains the game data, map, libraries, and fonts. Network requests are limited when it is opened from disk, so connecting an external language model is not available in this mode.
+
 ## Start here
 
 - **[Getting started](Getting-Started)** — from the title screen to your first turn.
@@ -21,7 +23,7 @@
 
 ## Current build
 
-**Version 1.2** (December 2026). Playable from 1999 to 2040; some systems are first estimates and continue to be refined. See the [changelog](https://github.com/alexxnep/polarity-game/blob/main/CHANGELOG.md).
+**Version 1.2** (December 2026). Playable from 1999 to 2040; some systems are first estimates and continue to be refined. See the [changelog](https://github.com/alexxnep/polarity-game/releases/tag/v1.2).
 
 ## Talk and report
 
